@@ -138,10 +138,13 @@ function jogoHTML(d, id, rotulo) {
   const linha = (idx, lado) => {
     if (idx == null) return `<div class="team tbd"><span class="nm">A definir</span><span class="sc"></span></div>`;
     const t = d.times[idx];
+    if (t.folga) return `<div class="team tbd"><span class="nm">Folga</span><span class="sc"></span></div>`;
     const cls = r ? (r.placar[lado] > r.placar[1-lado] ? "win" : "lose") : "";
-    return `<div class="team ${cls}"><span class="nm">${esc(t.nome)}${t.sigla ? `<span class="tag">${esc(t.sigla)}</span>` : ""}</span><span class="sc">${r ? r.placar[lado] : ""}</span></div>`;
+    return `<div class="team ${cls}"><span class="nm">${esc(t.nome)}${t.sigla ? `<span class="tag">${esc(t.sigla)}</span>` : ""}</span><span class="sc">${r && !r.folga ? r.placar[lado] : ""}</span></div>`;
   };
-  const info = r ? (r.wo ? "W.O." : r.ouro ? "Gol de Ouro" : "") : "";
+  const ag = d.agenda?.[id];
+  const quando = ag ? new Date(ag.quando).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", weekday: "short", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) : "";
+  const info = r ? (r.folga ? "Avançou direto" : r.wo ? "W.O." : r.ouro ? "Gol de Ouro" : "") : quando ? `📅 ${quando}` : "";
   return `<div class="game"><div class="id"><span>${rotulo ?? ""}</span><span>${info}</span></div>${linha(a,0)}${linha(b,1)}</div>`;
 }
 
@@ -173,13 +176,14 @@ function render(d) {
     `<div class="champion"><span class="cup">🏆</span><div><small>Campeão</small><b>${campeao ? esc(campeao.nome) : "A definir"}</b></div></div>`;
 
   const ordem = [...FASES.slice(0, 3).flatMap(f => f.jogos), "T", "F"];
-  const feitos = ordem.filter(id => d.jogos[id]).length;
+  const folgas = ordem.filter(id => d.jogos[id]?.folga).length;
+  const feitos = ordem.filter(id => d.jogos[id] && !d.jogos[id].folga).length;
   const prox = ordem.find(id => !d.jogos[id]);
   const faseAtual = !d.times.length ? "Inscrições" : !prox ? "Encerrado"
     : prox === "T" ? "Disputa do 3º" : (FASES.find(f => f.jogos.includes(prox))?.nome ?? "Final");
   document.getElementById("st-fase").textContent = faseAtual;
-  document.getElementById("st-jogos").textContent = `${feitos} / 16`;
-  document.getElementById("st-gols").textContent = Object.values(d.jogos).reduce((s, r) => s + r.placar[0] + r.placar[1], 0);
+  document.getElementById("st-jogos").textContent = `${feitos} / ${16 - folgas}`;
+  document.getElementById("st-gols").textContent = Object.values(d.jogos).filter(r => !r.folga).reduce((s, r) => s + r.placar[0] + r.placar[1], 0);
 
   for (const [campo, el] of [["gols","r-gols"],["assist","r-assist"],["defesas","r-defesas"]]) {
     const lista = ranking(d, campo);
