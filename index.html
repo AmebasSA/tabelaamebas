@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amebas x3 · Tabela do camp</title>
+<link rel="icon" href="logo.png">
+<style>
+  :root {
+    --navy: #0b0a5c;       /* azul-marinho do regulamento */
+    --navy-2: #1b1a7a;
+    --lav: #eef1f9;        /* fundo lavanda das caixas */
+    --line: #dde2f0;
+    --text: #1c1c3a;
+    --muted: #5d6280;
+    --gold: #e9b949;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, "DejaVu Sans", sans-serif; color: var(--text); background: #fff; }
+  header { background: var(--navy); color: #fff; padding: 40px 24px 36px; border-bottom: 6px solid var(--lav); }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .08em; opacity: .85; }
+  h1 { font-size: clamp(34px, 6vw, 60px); line-height: 1.02; margin: 10px 0 8px; font-weight: 800; }
+  .sub { font-size: 18px; opacity: .85; }
+  header img { width: 112px; height: auto; flex: none; filter: drop-shadow(0 6px 18px rgba(0,0,0,.35)); }
+  main { padding: 28px 24px 60px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 34px; }
+  .stat { background: var(--lav); padding: 18px 20px; }
+  .stat b { display: block; font-size: 30px; color: var(--navy); font-weight: 800; }
+  .stat span { color: var(--muted); font-size: 14px; }
+  h2 { color: var(--navy); font-size: 24px; margin: 0 0 14px; font-weight: 800; }
+  section { margin-bottom: 40px; }
+  /* chaveamento */
+  .bracket-scroll { overflow-x: auto; padding-bottom: 8px; }
+  .bracket { display: grid; grid-template-columns: repeat(4, minmax(200px, 1fr)); gap: 22px; min-width: 860px; }
+  .col { display: flex; flex-direction: column; }
+  .col h3 { margin: 0 0 10px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #fff; background: var(--navy); padding: 8px 12px; }
+  .col .games { flex: 1; display: flex; flex-direction: column; justify-content: space-around; gap: 12px; }
+  .game { border: 1px solid var(--line); background: #fff; }
+  .game .id { font-size: 11px; color: var(--muted); padding: 4px 10px 0; display: flex; justify-content: space-between; }
+  .team { display: flex; justify-content: space-between; align-items: center; padding: 7px 10px; gap: 8px; font-size: 14px; }
+  .team + .team { border-top: 1px solid var(--line); }
+  .team .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .team .sc { font-weight: 800; min-width: 22px; text-align: right; color: var(--navy); }
+  .team.win { background: var(--lav); font-weight: 700; }
+  .team.lose { color: var(--muted); }
+  .team.tbd .nm { color: #9aa0bb; font-style: italic; }
+  .tag { font-size: 10px; font-weight: 700; color: var(--navy); background: #fff; border: 1px solid var(--navy); padding: 0 4px; margin-left: 6px; }
+  .extra { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 22px; min-width: 860px; }
+  .champion { background: var(--navy); color: #fff; padding: 16px 18px; display: flex; align-items: center; gap: 12px; }
+  .champion .cup { font-size: 30px; }
+  .champion small { display: block; opacity: .75; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+  .champion b { font-size: 20px; }
+  /* rankings */
+  .ranks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  thead th { background: var(--navy); color: #fff; text-align: left; padding: 9px 10px; font-size: 13px; }
+  thead th:last-child, td:last-child { text-align: right; }
+  tbody tr:nth-child(odd) { background: var(--lav); }
+  td { padding: 8px 10px; }
+  td.pos { width: 34px; color: var(--muted); font-weight: 700; }
+  td .sg { color: var(--muted); font-size: 12px; margin-left: 6px; }
+  td.n { font-weight: 800; color: var(--navy); }
+  .empty { color: var(--muted); padding: 14px 10px; background: var(--lav); font-size: 14px; }
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; padding: 14px 24px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-weight: 700; letter-spacing: .04em; }
+  @media (max-width: 820px) {
+    .stats, .ranks { grid-template-columns: 1fr; }
+    header img { width: 80px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div>
+      <div class="eyebrow">AMEBAS CUP &nbsp;/&nbsp; 2026</div>
+      <h1>Tabela do camp</h1>
+      <div class="sub">Amebas x3 &nbsp;/&nbsp; Modalidade Bazinga</div>
+    </div>
+    <img src="logo.png" alt="Amebas">
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="stats">
+    <div class="stat"><b id="st-fase">—</b><span>fase atual</span></div>
+    <div class="stat"><b id="st-jogos">0 / 16</b><span>jogos disputados</span></div>
+    <div class="stat"><b id="st-gols">0</b><span>gols marcados</span></div>
+  </div>
+
+  <section>
+    <h2>Chaveamento</h2>
+    <div class="bracket-scroll">
+      <div class="bracket" id="bracket"></div>
+      <div class="extra" id="extra"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Estatísticas</h2>
+    <div class="ranks">
+      <div><table><thead><tr><th colspan="2">⚽ Artilharia</th><th>Gols</th></tr></thead><tbody id="r-gols"></tbody></table></div>
+      <div><table><thead><tr><th colspan="2">🎯 Assistências</th><th>Ast.</th></tr></thead><tbody id="r-assist"></tbody></table></div>
+      <div><table><thead><tr><th colspan="2">🧤 Defesas</th><th>Def.</th></tr></thead><tbody id="r-defesas"></tbody></table></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>AMEBAS CUP ©</span><span id="upd">Atualiza sozinho a cada minuto</span></div></footer>
+
+<script>
+const FASES = [
+  { nome: "Oitavas de final", jogos: ["O1","O2","O3","O4","O5","O6","O7","O8"] },
+  { nome: "Quartas de final", jogos: ["Q1","Q2","Q3","Q4"] },
+  { nome: "Semifinal", jogos: ["S1","S2"] },
+  { nome: "Final", jogos: ["F"] },
+];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+
+function lados(d, id) {
+  const res = j => d.jogos[j];
+  const venc = j => { const r = res(j); if (!r) return null; const [a,b] = lados(d,j); return r.placar[0] > r.placar[1] ? a : b; };
+  const perd = j => { const r = res(j); if (!r) return null; const [a,b] = lados(d,j); return r.placar[0] > r.placar[1] ? b : a; };
+  const n = Number(id.slice(1));
+  if (id[0] === "O") return [d.times[2*n-2] ? 2*n-2 : null, d.times[2*n-1] ? 2*n-1 : null];
+  if (id[0] === "Q") return [venc(`O${2*n-1}`), venc(`O${2*n}`)];
+  if (id[0] === "S") return [venc(`Q${2*n-1}`), venc(`Q${2*n}`)];
+  if (id === "F") return [venc("S1"), venc("S2")];
+  if (id === "T") return [perd("S1"), perd("S2")];
+}
+
+function jogoHTML(d, id, rotulo) {
+  const [a, b] = lados(d, id);
+  const r = d.jogos[id];
+  const linha = (idx, lado) => {
+    if (idx == null) return `<div class="team tbd"><span class="nm">A definir</span><span class="sc"></span></div>`;
+    const t = d.times[idx];
+    const cls = r ? (r.placar[lado] > r.placar[1-lado] ? "win" : "lose") : "";
+    return `<div class="team ${cls}"><span class="nm">${esc(t.nome)}${t.sigla ? `<span class="tag">${esc(t.sigla)}</span>` : ""}</span><span class="sc">${r ? r.placar[lado] : ""}</span></div>`;
+  };
+  const info = r ? (r.wo ? "W.O." : r.ouro ? "Gol de Ouro" : "") : "";
+  return `<div class="game"><div class="id"><span>${rotulo ?? ""}</span><span>${info}</span></div>${linha(a,0)}${linha(b,1)}</div>`;
+}
+
+function ranking(d, campo) {
+  const mapa = new Map();
+  for (const [id, r] of Object.entries(d.jogos)) {
+    const [a, b] = lados(d, id);
+    for (const [lado, idx] of [["a", a], ["b", b]]) {
+      for (const p of r.stats?.[lado]?.[campo] ?? []) {
+        const k = p.id ?? p.nome.toLowerCase();
+        const cur = mapa.get(k) ?? { nome: p.nome, sigla: d.times[idx]?.sigla ?? "", n: 0 };
+        cur.n += p.n; cur.nome = p.nome; mapa.set(k, cur);
+      }
+    }
+  }
+  return [...mapa.values()].sort((x, y) => y.n - x.n || x.nome.localeCompare(y.nome)).slice(0, 10);
+}
+
+function render(d) {
+  const br = document.getElementById("bracket");
+  br.innerHTML = FASES.map(f => `<div class="col"><h3>${f.nome}</h3><div class="games">${
+    f.jogos.map((id, i) => jogoHTML(d, id, f.jogos.length > 1 ? `Jogo ${i+1}` : "")).join("")}</div></div>`).join("");
+
+  const F = d.jogos.F, [fa, fb] = lados(d, "F");
+  const campeao = F ? d.times[F.placar[0] > F.placar[1] ? fa : fb] : null;
+  document.getElementById("extra").innerHTML =
+    `<div><div class="col"><h3>Disputa do 3º lugar</h3>${jogoHTML(d, "T")}</div></div>` +
+    `<div class="champion"><span class="cup">🏆</span><div><small>Campeão</small><b>${campeao ? esc(campeao.nome) : "A definir"}</b></div></div>`;
+
+  const ordem = [...FASES.slice(0, 3).flatMap(f => f.jogos), "T", "F"];
+  const feitos = ordem.filter(id => d.jogos[id]).length;
+  const prox = ordem.find(id => !d.jogos[id]);
+  const faseAtual = !d.times.length ? "Inscrições" : !prox ? "Encerrado"
+    : prox === "T" ? "Disputa do 3º" : (FASES.find(f => f.jogos.includes(prox))?.nome ?? "Final");
+  document.getElementById("st-fase").textContent = faseAtual;
+  document.getElementById("st-jogos").textContent = `${feitos} / 16`;
+  document.getElementById("st-gols").textContent = Object.values(d.jogos).reduce((s, r) => s + r.placar[0] + r.placar[1], 0);
+
+  for (const [campo, el] of [["gols","r-gols"],["assist","r-assist"],["defesas","r-defesas"]]) {
+    const lista = ranking(d, campo);
+    document.getElementById(el).innerHTML = lista.length
+      ? lista.map((p, i) => `<tr><td class="pos">${i+1}º</td><td>${esc(p.nome)}${p.sigla ? `<span class="sg">${esc(p.sigla)}</span>` : ""}</td><td class="n">${p.n}</td></tr>`).join("")
+      : `<tr><td colspan="3" class="empty">Ainda sem registros.</td></tr>`;
+  }
+  if (d.atualizado) document.getElementById("upd").textContent =
+    "Atualizado em " + new Date(d.atualizado).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
+}
+
+async function carregar() {
+  try {
+    const r = await fetch(`data.json?t=${Date.now()}`, { cache: "no-store" });
+    if (r.ok) render(await r.json());
+  } catch {}
+}
+carregar();
+setInterval(carregar, 60000);
+</script>
+</body>
+</html>
