@@ -83,6 +83,7 @@
   </div>
 </header>
 
+<div id="teste" hidden style="background:#fff4d6;color:#6b4b00;font-weight:700;text-align:center;padding:10px 16px;border-bottom:1px solid #f0d58a">🧪 Dados de TESTE: times e resultados fictícios, só pra mostrar como o site funciona.</div>
 <main class="wrap">
   <div class="stats">
     <div class="stat"><b id="st-fase">—</b><span>fase atual</span></div>
@@ -160,6 +161,7 @@ function ranking(d, campo) {
 }
 
 function render(d) {
+  document.getElementById("teste").hidden = d.camp !== "TESTE";
   const br = document.getElementById("bracket");
   br.innerHTML = FASES.map(f => `<div class="col"><h3>${f.nome}</h3><div class="games">${
     f.jogos.map((id, i) => jogoHTML(d, id, f.jogos.length > 1 ? `Jogo ${i+1}` : "")).join("")}</div></div>`).join("");
