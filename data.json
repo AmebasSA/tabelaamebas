@@ -1,7 +1,115 @@
 {
-  "camp": "Amebas x3 · Modalidade Bazinga",
-  "inicio": "2026-12-07",
-  "atualizado": "2026-11-30T15:17:44.107Z",
-  "times": [],
-  "jogos": {}
+  "camp": "TESTE",
+  "atualizado": "2026-12-01T10:55:02.025Z",
+  "times": [
+    {
+      "nome": "Manchester RJ",
+      "sigla": "RJ"
+    },
+    {
+      "nome": "Real Ameba",
+      "sigla": "RAM"
+    },
+    {
+      "nome": "Bazinga FC",
+      "sigla": "BZG"
+    },
+    {
+      "nome": "Os Crias",
+      "sigla": "CRI"
+    },
+    {
+      "nome": "Inter de Limão",
+      "sigla": "LIM"
+    },
+    {
+      "nome": "Galáticos",
+      "sigla": "GAL"
+    },
+    {
+      "nome": "Pivôs United",
+      "sigla": "PIV"
+    },
+    {
+      "nome": "Tropa do Gol",
+      "sigla": "TDG"
+    },
+    {
+      "nome": "Fúria Azul",
+      "sigla": "FUA"
+    },
+    {
+      "nome": "Sporting Hax",
+      "sigla": "SPH"
+    },
+    {
+      "nome": "Atlético Lag",
+      "sigla": "LAG"
+    },
+    {
+      "nome": "Ajax Ameba",
+      "sigla": "AJX"
+    },
+    {
+      "nome": "Barcelusa",
+      "sigla": "BCL"
+    },
+    {
+      "nome": "Kick Rate FC",
+      "sigla": "KRF"
+    },
+    {
+      "nome": "Esquadrão X3",
+      "sigla": "EX3"
+    },
+    {
+      "nome": "Last Dance",
+      "sigla": "LSD"
+    }
+  ],
+  "jogos": {
+    "O1": {
+      "placar": [
+        2,
+        1
+      ],
+      "wo": false,
+      "ouro": false,
+      "stats": {
+        "a": {
+          "gols": [
+            {
+              "nome": "ҜŶØ",
+              "n": 2
+            }
+          ],
+          "assist": [
+            {
+              "nome": "brine",
+              "n": 2
+            }
+          ],
+          "defesas": []
+        },
+        "b": {
+          "gols": [
+            {
+              "nome": "rebolante",
+              "n": 1
+            }
+          ],
+          "assist": [
+            {
+              "nome": "Defesas:",
+              "n": 1
+            }
+          ],
+          "defesas": []
+        }
+      },
+      "por": "andx (rec)",
+      "em": "2026-12-01T10:55:01.634Z",
+      "msg": "1577276834930753673"
+    }
+  }
 }
