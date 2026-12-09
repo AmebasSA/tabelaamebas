@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-09T02:06:02.522Z",
+  "atualizado": "2026-12-09T11:18:21.826Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -316,7 +316,67 @@
       "inscricao": "1577710199978983464"
     }
   ],
-  "jogos": {},
+  "jogos": {
+    "O7": {
+      "placar": [
+        2,
+        9
+      ],
+      "wo": false,
+      "ouro": false,
+      "stats": {
+        "a": {
+          "gols": [
+            {
+              "nome": "digoshowww",
+              "n": 1
+            },
+            {
+              "nome": "Flow",
+              "n": 1
+            }
+          ],
+          "assist": [
+            {
+              "nome": "Defesas:",
+              "n": 1
+            }
+          ],
+          "defesas": []
+        },
+        "b": {
+          "gols": [
+            {
+              "nome": "sancho",
+              "n": 6
+            },
+            {
+              "nome": "midnv",
+              "n": 2
+            }
+          ],
+          "assist": [
+            {
+              "nome": "🦄",
+              "n": 4
+            },
+            {
+              "nome": "midnv",
+              "n": 2
+            },
+            {
+              "nome": "sancho",
+              "n": 1
+            }
+          ],
+          "defesas": []
+        }
+      },
+      "por": "andx",
+      "em": "2026-12-09T11:18:19.831Z",
+      "msg": "1580181803086651433"
+    }
+  },
   "agenda": {
     "O7": {
       "quando": "2026-12-09T01:30:00.000Z",
