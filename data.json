@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-07T02:59:59.550Z",
+  "atualizado": "2026-12-09T02:06:02.522Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -317,5 +317,22 @@
     }
   ],
   "jogos": {},
-  "agenda": {}
+  "agenda": {
+    "O7": {
+      "quando": "2026-12-09T01:30:00.000Z",
+      "por": "Fløw",
+      "porId": "1200898500267888801",
+      "remarcacoes": 0,
+      "msg": "1579986455189786815",
+      "lembrete": true
+    },
+    "O8": {
+      "quando": "2026-12-09T01:30:00.000Z",
+      "por": "MECZIN",
+      "porId": "1035028943415287839",
+      "remarcacoes": 0,
+      "msg": "1579990255841320971",
+      "lembrete": true
+    }
+  }
 }
