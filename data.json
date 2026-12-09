@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-09T11:26:47.277Z",
+  "atualizado": "2026-12-09T11:30:58.240Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -389,6 +389,71 @@
       "por": "andx",
       "em": "2026-12-09T11:26:46.646Z",
       "msg": "1580181803086651433"
+    },
+    "O8": {
+      "placar": [
+        3,
+        5
+      ],
+      "wo": false,
+      "ouro": false,
+      "stats": {
+        "a": {
+          "gols": [
+            {
+              "nome": "snap",
+              "n": 1
+            },
+            {
+              "nome": "dreka",
+              "n": 1
+            }
+          ],
+          "assist": [
+            {
+              "nome": "Defesas: MECZIN",
+              "n": 3
+            }
+          ],
+          "defesas": [
+            {
+              "nome": "MECZIN",
+              "n": 3
+            }
+          ]
+        },
+        "b": {
+          "gols": [
+            {
+              "nome": "richaard",
+              "n": 2
+            },
+            {
+              "nome": "budoks",
+              "n": 2
+            }
+          ],
+          "assist": [
+            {
+              "nome": "budoks",
+              "n": 2
+            },
+            {
+              "nome": "l.sezarr",
+              "n": 1
+            }
+          ],
+          "defesas": [
+            {
+              "nome": "l.sezarr",
+              "n": 6
+            }
+          ]
+        }
+      },
+      "por": "andx",
+      "em": "2026-12-09T11:30:57.484Z",
+      "msg": "1580184980871585853"
     }
   },
   "agenda": {
