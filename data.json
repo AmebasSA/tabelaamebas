@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-11T02:31:53.481Z",
+  "atualizado": "2026-12-11T02:31:57.172Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -413,12 +413,7 @@
               "n": 1
             }
           ],
-          "assist": [
-            {
-              "nome": "Defesas: MECZIN",
-              "n": 3
-            }
-          ],
+          "assist": [],
           "defesas": [
             {
               "nome": "MECZIN",
@@ -456,7 +451,7 @@
         }
       },
       "por": "andx",
-      "em": "2026-12-09T11:30:57.484Z",
+      "em": "2026-12-11T02:31:56.882Z",
       "msg": "1580184980871585853"
     },
     "O4": {
