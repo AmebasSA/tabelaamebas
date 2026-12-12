@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-11T19:20:00.894Z",
+  "atualizado": "2026-12-12T18:20:46.962Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -326,7 +326,7 @@
     "O7": {
       "placar": [
         2,
-        9
+        10
       ],
       "wo": false,
       "ouro": false,
@@ -342,12 +342,7 @@
               "n": 1
             }
           ],
-          "assist": [
-            {
-              "nome": "Defesas: xavieu",
-              "n": 9
-            }
-          ],
+          "assist": [],
           "defesas": [
             {
               "nome": "xavieu",
@@ -359,7 +354,7 @@
           "gols": [
             {
               "nome": "sancho",
-              "n": 6
+              "n": 7
             },
             {
               "nome": "midnv",
@@ -547,7 +542,7 @@
       "porId": "1414731085891375274",
       "remarcacoes": 0,
       "msg": "1581013472613900352",
-      "lembrete": false
+      "lembrete": true
     }
   },
   "prazos": {
