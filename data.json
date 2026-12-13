@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-12T22:35:23.359Z",
+  "atualizado": "2026-12-13T20:54:04.488Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -501,6 +501,77 @@
       "por": "andx",
       "em": "2026-12-11T02:31:52.720Z",
       "msg": "1580774093005918421"
+    },
+    "O5": {
+      "placar": [
+        10,
+        3
+      ],
+      "wo": false,
+      "ouro": false,
+      "stats": {
+        "a": {
+          "gols": [
+            {
+              "id": "1162403797113524254",
+              "nome": "muller",
+              "n": 7
+            },
+            {
+              "id": "1348000088592482314",
+              "nome": "jaya",
+              "n": 2
+            }
+          ],
+          "assist": [
+            {
+              "id": "1356750861568577536",
+              "nome": "nnoitra",
+              "n": 3
+            },
+            {
+              "id": "1348000088592482314",
+              "nome": "jaya",
+              "n": 1
+            }
+          ],
+          "defesas": [
+            {
+              "id": "1356750861568577536",
+              "nome": "nnoitra",
+              "n": 2
+            }
+          ]
+        },
+        "b": {
+          "gols": [
+            {
+              "nome": "Zenky",
+              "n": 2
+            },
+            {
+              "id": "1414731085891375274",
+              "nome": "laver",
+              "n": 1
+            }
+          ],
+          "assist": [
+            {
+              "nome": "Defesas: TGF Roque",
+              "n": 2
+            }
+          ],
+          "defesas": [
+            {
+              "nome": "TGF Roque",
+              "n": 2
+            }
+          ]
+        }
+      },
+      "por": "andx",
+      "em": "2026-12-13T20:53:59.121Z",
+      "msg": "1581776221086163126"
     }
   },
   "agenda": {
