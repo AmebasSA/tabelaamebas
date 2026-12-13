@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-13T20:54:04.488Z",
+  "atualizado": "2026-12-13T20:54:19.744Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -555,12 +555,7 @@
               "n": 1
             }
           ],
-          "assist": [
-            {
-              "nome": "Defesas: TGF Roque",
-              "n": 2
-            }
-          ],
+          "assist": [],
           "defesas": [
             {
               "nome": "TGF Roque",
