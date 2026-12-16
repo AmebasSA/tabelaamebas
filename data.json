@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-16T02:22:13.502Z",
+  "atualizado": "2026-12-16T02:22:16.640Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -678,6 +678,29 @@
       "por": "andx",
       "em": "2026-12-16T02:22:12.911Z",
       "msg": "1582583599948107928"
+    },
+    "O3": {
+      "placar": [
+        0,
+        3
+      ],
+      "wo": true,
+      "ouro": false,
+      "stats": {
+        "a": {
+          "gols": [],
+          "assist": [],
+          "defesas": []
+        },
+        "b": {
+          "gols": [],
+          "assist": [],
+          "defesas": []
+        }
+      },
+      "por": "andx",
+      "em": "2026-12-16T02:22:16.236Z",
+      "msg": "1582583613822607461"
     }
   },
   "agenda": {
