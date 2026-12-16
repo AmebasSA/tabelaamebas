@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-13T20:57:58.936Z",
+  "atualizado": "2026-12-16T02:22:10.108Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -568,6 +568,93 @@
       "por": "andx",
       "em": "2026-12-13T20:53:59.121Z",
       "msg": "1581776221086163126"
+    },
+    "O6": {
+      "placar": [
+        31,
+        4
+      ],
+      "wo": false,
+      "ouro": false,
+      "stats": {
+        "a": {
+          "gols": [
+            {
+              "nome": "kyo",
+              "n": 13
+            },
+            {
+              "nome": "KNK 🧙🏻",
+              "n": 14
+            },
+            {
+              "nome": "france",
+              "n": 2
+            }
+          ],
+          "assist": [
+            {
+              "nome": "KNK 🧙🏻",
+              "n": 10
+            },
+            {
+              "nome": "kyo",
+              "n": 10
+            },
+            {
+              "nome": "france",
+              "n": 2
+            }
+          ],
+          "defesas": [
+            {
+              "nome": "france",
+              "n": 4
+            }
+          ]
+        },
+        "b": {
+          "gols": [
+            {
+              "nome": "s'enju",
+              "n": 4
+            }
+          ],
+          "assist": [
+            {
+              "nome": "purpel",
+              "n": 2
+            }
+          ],
+          "defesas": []
+        }
+      },
+      "por": "sacath",
+      "em": "2026-12-14T12:19:40.944Z",
+      "msg": "1582009181223919651"
+    },
+    "O1": {
+      "placar": [
+        3,
+        0
+      ],
+      "wo": true,
+      "ouro": false,
+      "stats": {
+        "a": {
+          "gols": [],
+          "assist": [],
+          "defesas": []
+        },
+        "b": {
+          "gols": [],
+          "assist": [],
+          "defesas": []
+        }
+      },
+      "por": "andx",
+      "em": "2026-12-16T02:22:05.827Z",
+      "msg": "1582583571258806403"
     }
   },
   "agenda": {
@@ -617,14 +704,14 @@
       "porId": "1000239953172758628",
       "remarcacoes": 0,
       "msg": "1581439350040952855",
-      "lembrete": false
+      "lembrete": true
     },
     "O6": {
       "quando": "2026-12-14T00:30:00.000Z",
       "por": "KNK",
       "porId": "349312398575927314",
       "remarcacoes": 0,
-      "lembrete": false,
+      "lembrete": true,
       "msg": "1581776410500923485"
     }
   },
