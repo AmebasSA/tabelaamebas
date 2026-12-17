@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-16T02:22:16.640Z",
+  "atualizado": "2026-12-17T14:20:18.342Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -759,6 +759,14 @@
       "remarcacoes": 0,
       "lembrete": true,
       "msg": "1581776410500923485"
+    },
+    "Q2": {
+      "quando": "2026-12-18T00:30:00.000Z",
+      "por": "leak",
+      "porId": "988150910955970630",
+      "remarcacoes": 0,
+      "lembrete": false,
+      "msg": "1583126686155800639"
     }
   },
   "prazos": {
