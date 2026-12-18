@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-17T20:14:55.888Z",
+  "atualizado": "2026-12-18T15:57:07.561Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -701,6 +701,73 @@
       "por": "andx",
       "em": "2026-12-16T02:22:16.236Z",
       "msg": "1582583613822607461"
+    },
+    "Q2": {
+      "placar": [
+        5,
+        40
+      ],
+      "wo": false,
+      "ouro": false,
+      "stats": {
+        "a": {
+          "gols": [
+            {
+              "nome": "zen.",
+              "n": 3
+            },
+            {
+              "nome": "yussfo",
+              "n": 1
+            },
+            {
+              "nome": "dany",
+              "n": 1
+            }
+          ],
+          "assist": [
+            {
+              "nome": "skillerz310",
+              "n": 1
+            }
+          ],
+          "defesas": []
+        },
+        "b": {
+          "gols": [
+            {
+              "nome": "ikkena.wav",
+              "n": 22
+            },
+            {
+              "nome": "yulin",
+              "n": 13
+            },
+            {
+              "nome": "destroy",
+              "n": 3
+            }
+          ],
+          "assist": [
+            {
+              "nome": "yulin",
+              "n": 16
+            },
+            {
+              "nome": "ikkena.wav",
+              "n": 7
+            },
+            {
+              "nome": "destroy",
+              "n": 5
+            }
+          ],
+          "defesas": []
+        }
+      },
+      "por": "andx",
+      "em": "2026-12-18T15:57:06.334Z",
+      "msg": "1583513450221412515"
     }
   },
   "agenda": {
@@ -765,8 +832,16 @@
       "por": "leak",
       "porId": "988150910955970630",
       "remarcacoes": 1,
-      "lembrete": false,
+      "lembrete": true,
       "msg": "1583126686155800639"
+    },
+    "Q4": {
+      "quando": "2026-12-18T02:15:00.000Z",
+      "por": "zxL",
+      "porId": "1516944909108514998",
+      "remarcacoes": 0,
+      "msg": "1583290663510876264",
+      "lembrete": true
     }
   },
   "prazos": {
