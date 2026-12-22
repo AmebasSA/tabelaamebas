@@ -1,7 +1,7 @@
 {
   "camp": "Amebas x3 · Modalidade Bazinga",
   "inicio": "2026-12-07",
-  "atualizado": "2026-12-22T11:15:24.009Z",
+  "atualizado": "2026-12-22T11:15:29.242Z",
   "times": [
     {
       "nome": "NEWJEANS",
@@ -709,7 +709,7 @@
     },
     "Q2": {
       "placar": [
-        5,
+        4,
         40
       ],
       "wo": false,
@@ -718,52 +718,51 @@
         "a": {
           "gols": [
             {
+              "id": "518576251053539331",
               "nome": "zen.",
               "n": 3
             },
             {
-              "nome": "yussfo",
-              "n": 1
-            },
-            {
+              "id": "948597574833684550",
               "nome": "dany",
               "n": 1
             }
           ],
-          "assist": [
-            {
-              "nome": "skillerz310",
-              "n": 1
-            }
-          ],
+          "assist": [],
           "defesas": []
         },
         "b": {
           "gols": [
             {
-              "nome": "ikkena.wav",
+              "id": "853413877500739624",
+              "nome": "ikkena",
               "n": 22
             },
             {
-              "nome": "yulin",
+              "id": "1271246166817767479",
+              "nome": "dao",
               "n": 13
             },
             {
-              "nome": "destroy",
+              "id": "1274638067361382410",
+              "nome": "Santa",
               "n": 3
             }
           ],
           "assist": [
             {
-              "nome": "yulin",
+              "id": "1271246166817767479",
+              "nome": "dao",
               "n": 16
             },
             {
-              "nome": "ikkena.wav",
+              "id": "853413877500739624",
+              "nome": "ikkena",
               "n": 7
             },
             {
-              "nome": "destroy",
+              "id": "1274638067361382410",
+              "nome": "Santa",
               "n": 5
             }
           ],
@@ -771,7 +770,7 @@
         }
       },
       "por": "andx",
-      "em": "2026-12-18T15:57:06.334Z",
+      "em": "2026-12-22T11:15:28.577Z",
       "msg": "1583513450221412515"
     },
     "Q1": {
